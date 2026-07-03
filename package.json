@@ -6,9 +6,14 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+<<<<<<< HEAD
     "preview": "vite preview",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
+=======
+    "lint": "oxlint",
+    "preview": "vite preview"
+>>>>>>> 250e0ee6ac5c83bbf2a70e0a04aa6e73e3addea8
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.2",
@@ -24,8 +29,15 @@
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.3",
+<<<<<<< HEAD
     "gh-pages": "^6.3.0",
     "oxlint": "^1.71.0",
     "vite": "^8.1.1"
   }
 }
+=======
+    "oxlint": "^1.71.0",
+    "vite": "^8.1.1"
+  }
+}
+>>>>>>> 250e0ee6ac5c83bbf2a70e0a04aa6e73e3addea8
